@@ -500,6 +500,14 @@ body {
     .hero-content h1 {
         font-size: 48px;
     }
+    .pets-content {
+    max-width: 100%;
+}
+
+.pets-image {
+    max-width: 100%;
+}
+    
 }
 
 
@@ -568,6 +576,10 @@ body {
         flex-direction: column;
         text-align: center;
     }
+    .pets-image {
+    margin: 20px auto;
+}
+    
 }
 /* Responsive Design */
 
@@ -605,7 +617,21 @@ body {
     font-weight: 600;
     line-height: 1.8;
 }
+/* Pets Collage Image */
 
+.pets-image {
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.pets-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
 
     font-weight: 600;
     line-height: 1.8;
