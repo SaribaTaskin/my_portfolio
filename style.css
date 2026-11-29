@@ -148,17 +148,14 @@ body {
     color: #594431;
     margin-top: 22px;
 }
-
 .hero-description {
-    max-width: 500px;
-    font-size: 14px;
+    max-width: 600px;
+    font-size: 16px;
     line-height: 1.9;
-    color: #66533F;
+    color: #493525;
+    font-weight: 600;
     margin-top: 25px;
 }
-
-
-
 
 /* Hero Buttons */
 
@@ -595,31 +592,10 @@ body {
 
 .pets-content > p {
     max-width: 700px;
-    margin: 0 auto 35px;
-    color: #66533F;
-    font-size: 15px;
-    line-height: 1.9;
-}
-
-.pets-image {
-    padding: 12px;
-    background-color: #F8F1E5;
-    border: 1px solid #D8C6AA;
-    box-shadow: 0 10px 25px rgba(65, 45, 27, 0.15);
-    transform: rotate(-1deg);
-}
-
-.pets-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-.pets-content .pets-caption {
-    margin-top: 28px;
-    margin-bottom: 0;
-    color: #3d3024;
-    font-family: 'Playfair Display', serif;
+    margin: 0 auto 25px;
+    color: #493525;
     font-size: 17px;
-    font-style: italic;
+    font-weight: 600;
+    line-height: 1.8;
 }
+
