@@ -620,17 +620,17 @@ body {
 /* Pets Collage Image */
 .pets-image {
     width: 100%;
-    max-width: 1000px;
+    max-width: 100%;
     margin: 20px auto;
     text-align: center;
 }
 
 .pets-image img {
     display: block;
-    width: auto;
-    max-width: 100%;
+    width: 100%;
+    max-width: 1000px;
     height: auto;
-    max-height: 65vh;
+    max-height: none;
     object-fit: contain;
     margin: 0 auto;
 }
