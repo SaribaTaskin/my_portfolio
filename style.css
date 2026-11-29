@@ -576,9 +576,7 @@ body {
 }
 
 
-/* =================================
-   MY PETS SECTION
-================================= */
+/* PETS SECTION */
 
 .pets-section {
     background-color: #E9DDC8;
@@ -590,6 +588,11 @@ body {
     text-align: center;
 }
 
+.pets-content h2 {
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
 .pets-content > p {
     max-width: 700px;
     margin: 0 auto 25px;
@@ -598,4 +601,3 @@ body {
     font-weight: 600;
     line-height: 1.8;
 }
-
