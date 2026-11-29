@@ -206,15 +206,18 @@ body {
 
 .scroll-text {
     position: absolute;
-    bottom: 25px;
+    bottom: 55px;
     left: 50%;
     transform: translateX(-50%);
 
-    color: #806044;
+    color: #755033;
     text-decoration: none;
-    font-size: 12px;
+    font-size: 13px;
     letter-spacing: 4px;
-    font-weight: 650;
+    font-weight: 700;
+
+    z-index: 10;
+    white-space: nowrap;
 }
 
 
