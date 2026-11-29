@@ -574,30 +574,39 @@ body {
 @media (max-width: 650px) {
     /* Your existing responsive CSS */
 }
-
-
 /* PETS SECTION */
 
 .pets-section {
     background-color: #E9DDC8;
 }
 
+/* Heading Area */
+.pets-section .section-heading {
+    margin-bottom: 20px;
+}
+
+.pets-section .section-heading h2 {
+    margin-bottom: 0;
+}
+
+/* Pets Content */
 .pets-content {
     max-width: 1000px;
-    margin: auto;
+    margin: 0 auto;
     text-align: center;
 }
 
-.pets-content h2 {
-    margin-bottom: 20px;
-    font-weight: 700;
-}
-
+/* Pets Description */
 .pets-content > p {
     max-width: 700px;
     margin: 0 auto 25px;
     color: #493525;
     font-size: 17px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+
     font-weight: 600;
     line-height: 1.8;
 }
